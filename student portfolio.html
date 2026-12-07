@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-image: linear-gradient(
+                rgba(12, 20, 45, 0.88),
+                rgba(25, 35, 65, 0.90)
+            ), url("https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1600&q=80");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: #333;
+            line-height: 1.7;
+        }
+
+        /* Navigation Bar */
+        .navbar {
+            background-color: rgba(15, 23, 42, 0.95);
+            padding: 18px;
+            text-align: center;
+            border-bottom: 3px solid #38bdf8;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin: 0 12px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .navbar a:hover {
+            color: #38bdf8;
+        }
+
+        /* Header Section */
+        .hero {
+            text-align: center;
+            color: white;
+            padding: 55px 20px;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 5px solid #38bdf8;
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 {
+            font-size: 38px;
+            color: #7dd3fc;
+            margin-bottom: 8px;
+        }
+
+        .hero p {
+            font-size: 18px;
+        }
+
+        /* Main Container */
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: 0 auto 35px;
+        }
+
+        /* Content Cards */
+        .card {
+            background-color: rgba(255, 255, 255, 0.97);
+            margin: 22px 0;
+            padding: 25px;
+            border-radius: 15px;
+            border: 1px solid #dbeafe;
+            border-left: 6px solid #0ea5e9;
+            box-shadow: 0 8px 22px rgba(0, 0, 0, 0.18);
+        }
+
+        .card h2 {
+            color: #075985;
+            margin-bottom: 12px;
+            border-bottom: 2px solid #bae6fd;
+            padding-bottom: 8px;
+        }
+
+        .card ul,
+        .card ol {
+            padding-left: 25px;
+        }
+
+        .card li {
+            margin: 6px 0;
+        }
+
+        /* Skill Tags */
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 12px;
+        }
+
+        .skill {
+            background-color: #e0f2fe;
+            color: #075985;
+            padding: 8px 16px;
+            border: 1px solid #7dd3fc;
+            border-radius: 20px;
+            font-weight: bold;
+        }
+
+        /* Project Boxes */
+        .project {
+            background-color: #f0f9ff;
+            border: 1px solid #bae6fd;
+            padding: 15px;
+            margin: 12px 0;
+            border-radius: 10px;
+        }
+
+        .project h3 {
+            color: #0369a1;
+        }
+
+        /* Contact Section */
+        .contact a {
+            color: #0369a1;
+            text-decoration: none;
+        }
+
+        .contact a:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: #0f172a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            border-top: 3px solid #38bdf8;
+        }
+
+        /* Mobile Friendly */
+        @media (max-width: 600px) {
+            .navbar a {
+                display: inline-block;
+                margin: 5px;
+            }
+
+            .hero h1 {
+                font-size: 29px;
+            }
+
+            .container {
+                width: 94%;
+            }
+
+            .card {
+                padding: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <div class="navbar">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#hobbies">Hobbies</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <img
+            src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80"
+            alt="Profile portrait"
+            class="profile-img"
+        >
+
+        <h1>Pulivarthi sruthi</h1>
+        <p>B.Tech Student | Aspiring AI & ML Engineer</p>
+        <p>Welcome to my personal portfolio!</p>
+    </div>
+
+    <div class="container">
+
+        <!-- About Me -->
+        <div class="card" id="about">
+            <h2>👋 About Me</h2>
+            <p>
+                Hello! I am a passionate engineering student interested
+                in technology, programming, and Artificial Intelligence.
+                I enjoy learning new skills, solving problems, and
+                creating innovative projects. My goal is to become a
+                successful software professional.
+            </p>
+        </div>
+
+        <!-- Education -->
+        <div class="card" id="education">
+            <h2>🎓 Education</h2>
+            <ol>
+                <li>
+                    <strong>B.Tech in CSE (AI & ML)</strong><br>
+                    NRI UNIVERSITY — Currently Pursuing
+                </li>
+                <li>
+                    <strong>Intermediate</strong><br>
+                    Sri Harshini Junior college — Year of Completion
+                </li>
+                <li>
+                    <strong>School Education</strong><br>
+                    Gomathy Public School — Year of Completion
+                </li>
+            </ol>
+        </div>
+
+        <!-- Skills -->
+        <div class="card" id="skills">
+            <h2>💻 My Skills</h2>
+            <p>Here are some of the skills I am learning:</p>
+
+            <div class="skills">
+                <span class="skill">HTML</span>
+                <span class="skill">CSS</span>
+                <span class="skill">Python</span>
+                <span class="skill">C Programming</span>
+                <span class="skill">Artificial Intelligence</span>
+                <span class="skill">Machine Learning</span>
+                <span class="skill">Communication</span>
+                <span class="skill">Problem Solving</span>
+            </div>
+        </div>
+
+        <!-- Hobbies -->
+        <div class="card" id="hobbies">
+            <h2>🎨 My Hobbies</h2>
+            <ul>
+                <li>Reading books and learning new things</li>
+                <li>Listening to music</li>
+                <li>Exploring new technologies</li>
+                <li>Coding and building websites</li>
+                <li>Photography and travelling</li>
+            </ul>
+        </div>
+
+        <!-- Projects -->
+        <div class="card" id="projects">
+            <h2>🚀 My Projects</h2>
+
+            <div class="project">
+                <h3>1. Personal Portfolio Website</h3>
+                <p>
+                    A responsive personal website created using HTML
+                    and CSS to showcase my education, skills, and interests.
+                </p>
+            </div>
+
+            <div class="project">
+                <h3>2. Student Registration Page</h3>
+                <p>
+                    A simple webpage designed to collect student details
+                    using HTML forms and CSS styling.
+                </p>
+            </div>
+
+            <div class="project">
+                <h3>3. Python Calculator</h3>
+                <p>
+                    A beginner-friendly Python program that performs
+                    basic arithmetic operations.
+                </p>
+            </div>
+        </div>
+
+        <!-- Contact -->
+        <div class="card contact" id="contact">
+            <h2>📩 Contact Me</h2>
+            <p><strong>Email:</strong>
+                <a href="mailto:yourname@example.com">
+                    sruthipulivarthi81@gmail.com@example.com
+                </a>
+            </p>
+            <p><strong>Phone:</strong> +91 XXXXXXXXXX</p>
+            <p><strong>Location:</strong> Vijayawada, India</p>
+            <p><strong>LinkedIn:</strong>
+                <a href="https://www.linkedin.com/" target="_blank"
+                   rel="noopener noreferrer">Visit my LinkedIn</a>
+            </p>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <p>© 2026 Pulivarthi sruthi | My Personal Portfolio</p>
+        <p>Designed with ❤️ using HTML and CSS</p>
+    </div>
+
+</body>
+</html>
